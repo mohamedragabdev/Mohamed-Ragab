@@ -62,19 +62,23 @@ export const About: React.FC = () => {
             <ul className="space-y-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
               <li className="flex items-start gap-2">
                 <Check className="w-4 h-4 text-brand-500 shrink-0 mt-0.5" />
-                <span>REST API Architecture &amp; Service Layer separation</span>
+                <span>REST API Architecture &amp; Layered Service Design</span>
               </li>
               <li className="flex items-start gap-2">
                 <Check className="w-4 h-4 text-brand-500 shrink-0 mt-0.5" />
-                <span>Full-Stack product delivery (Laravel, Blade, JS, Reverb)</span>
+                <span>Relational Schema Design &amp; Index Optimization (MySQL)</span>
               </li>
               <li className="flex items-start gap-2">
                 <Check className="w-4 h-4 text-brand-500 shrink-0 mt-0.5" />
-                <span>Decoupled Relational (MySQL) &amp; Vector (pgvector) storage</span>
+                <span>Sanctum Token Auth, RBAC, Policies &amp; Rate Limiting</span>
               </li>
               <li className="flex items-start gap-2">
                 <Check className="w-4 h-4 text-brand-500 shrink-0 mt-0.5" />
-                <span>Fail-closed deterministic RAG citations &amp; safety scoping</span>
+                <span>Automated API &amp; Unit Testing (Pest &amp; PHPUnit)</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <Check className="w-4 h-4 text-brand-500 shrink-0 mt-0.5" />
+                <span>Docker Containerization &amp; Kubernetes Fundamentals</span>
               </li>
             </ul>
           </div>

@@ -1,21 +1,21 @@
 import React from 'react';
-import { GraduationCap, Calendar, MapPin } from 'lucide-react';
-import { educationData } from '../../data/portfolioData';
+import { GraduationCap, Calendar, MapPin, Globe2 } from 'lucide-react';
+import { educationData, languagesData } from '../../data/portfolioData';
 
 export const Education: React.FC = () => {
   return (
     <section id="education" className="py-20">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         {/* Section Header */}
         <div className="space-y-2">
           <div className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-brand-600 dark:text-brand-400 uppercase tracking-wider">
             <span>08 // Academic Background</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
-            Education
+            Education &amp; Languages
           </h2>
           <p className="text-sm text-slate-600 dark:text-slate-400 max-w-2xl">
-            Engineering foundation supporting software systems, algorithmic thinking, and architectural rigor.
+            Engineering foundation supporting software systems, algorithmic thinking, and linguistic proficiency.
           </p>
         </div>
 
@@ -58,6 +58,30 @@ export const Education: React.FC = () => {
               </p>
             </div>
           ))}
+        </div>
+
+        {/* Languages Card */}
+        <div className="p-6 sm:p-7 rounded-2xl bg-white dark:bg-bg-dark-card border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+          <div className="flex items-center gap-2 font-mono text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider">
+            <Globe2 className="w-4 h-4 text-brand-500" />
+            <span>Languages &amp; Proficiency</span>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            {languagesData.map((item) => (
+              <div
+                key={item.language}
+                className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700/70 flex flex-col justify-between"
+              >
+                <span className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                  {item.language}
+                </span>
+                <span className="text-xs font-mono text-brand-600 dark:text-brand-400 mt-1">
+                  {item.proficiency}
+                </span>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

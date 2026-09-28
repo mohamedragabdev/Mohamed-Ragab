@@ -5,25 +5,32 @@ import { personalInfo } from '../../data/portfolioData';
 export const GithubSection: React.FC = () => {
   const repositories = [
     {
+      name: 'vexo',
+      url: 'https://github.com/mohamedragabdev/vexo',
+      description: 'RESTful messaging API with phone-number registration, Sanctum token authentication, Laravel Policies, message state transitions, and Reverb broadcasting.',
+      tech: ['PHP 8.5', 'Laravel 13', 'MySQL', 'Sanctum', 'Pest', 'Reverb'],
+      badge: 'In Development'
+    },
+    {
+      name: 'docker-containers',
+      url: 'https://github.com/mohamedragabdev/docker-containers',
+      description: 'Hands-on containerization and Kubernetes cluster orchestration workflows for Laravel and MySQL stacks on Minikube.',
+      tech: ['Docker', 'Docker Compose', 'Kubernetes', 'Minikube', 'Linux'],
+      badge: 'DevOps'
+    },
+    {
       name: 'glucoRag',
       url: 'https://github.com/mohamedragabdev/glucoRag',
-      description: 'Medical RAG system for Type 2 Diabetes screening guidance with Laravel API orchestration, FastAPI retrieval, and Supabase/pgvector vector storage.',
+      description: 'Medical RAG system for Type 2 Diabetes screening guidance with Laravel API orchestration, async queues, and Supabase/pgvector.',
       tech: ['Laravel', 'FastAPI', 'pgvector', 'LangChain', 'React', 'TypeScript'],
-      badge: 'Flagship'
+      badge: 'AI Hackathon 2026'
     },
     {
       name: 'ecommerce-api',
       url: 'https://github.com/mohamedragabdev/ecommerce-api',
-      description: 'Role-based e-commerce REST API built with Laravel Sanctum, layered service architecture, event-driven email notifications, and database seeders.',
+      description: 'Role-based e-commerce REST API with layered architecture (Controllers → Form Requests → Services → Models), Sanctum auth, and event notifications.',
       tech: ['PHP', 'Laravel', 'MySQL', 'Sanctum', 'REST API'],
-      badge: 'Backend'
-    },
-    {
-      name: 'taskaty',
-      url: 'https://github.com/mohamedragabdev/taskaty',
-      description: 'Task management web application with priority tracking, category segmentation, and full CRUD operations.',
-      tech: ['Laravel', 'PHP', 'Blade', 'Bootstrap', 'MySQL'],
-      badge: 'Full-Stack'
+      badge: 'Backend API'
     }
   ];
 
@@ -57,7 +64,7 @@ export const GithubSection: React.FC = () => {
         </div>
 
         {/* Repositories Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {repositories.map((repo) => (
             <a
               key={repo.name}

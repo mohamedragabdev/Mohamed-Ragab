@@ -15,7 +15,7 @@ export const Leadership: React.FC = () => {
             Leadership &amp; Certifications
           </h2>
           <p className="text-sm text-slate-600 dark:text-slate-400 max-w-2xl">
-            Community leadership, team coordination, and competitive program achievements.
+            Community leadership, AI hackathon participation, and competitive training program achievements.
           </p>
         </div>
 

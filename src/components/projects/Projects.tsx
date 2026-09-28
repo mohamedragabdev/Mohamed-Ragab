@@ -25,14 +25,17 @@ export const Projects: React.FC = () => {
         {/* Featured Projects Stack */}
         <div className="space-y-8">
           {featuredProjects.map((project) => {
+            const isVexo = project.id === 'vexo';
+            const isDocker = project.id === 'docker-kubernetes';
             const isGlucoRag = project.id === 'glucorag';
-            const isShifago = project.id === 'shifago';
 
             return (
               <article
                 key={project.id}
                 className={`p-6 sm:p-8 rounded-2xl border transition-all duration-200 hover:-translate-y-1 ${
-                  isGlucoRag
+                  isVexo
+                    ? 'bg-gradient-to-b from-white to-amber-50/20 dark:from-bg-dark-card dark:to-bg-dark-elevated/80 border-amber-500/30 dark:border-amber-500/30 shadow-md ring-1 ring-amber-500/10'
+                    : isGlucoRag
                     ? 'bg-gradient-to-b from-white to-slate-50/80 dark:from-bg-dark-card dark:to-bg-dark-elevated/80 border-brand-500/40 dark:border-brand-500/40 shadow-md ring-1 ring-brand-500/15'
                     : 'bg-white dark:bg-bg-dark-card border-slate-200 dark:border-slate-800 shadow-sm hover:border-slate-300 dark:hover:border-slate-700'
                 }`}
@@ -42,10 +45,24 @@ export const Projects: React.FC = () => {
                   <div className="space-y-1.5">
                     <div className="flex items-center gap-2 flex-wrap">
                       <span className="font-mono text-xs text-brand-600 dark:text-brand-400 font-semibold uppercase">
-                        {isGlucoRag ? 'Flagship Architecture' : isShifago ? 'Healthcare Platform' : 'Backend REST API'}
+                        {isVexo
+                          ? 'RESTful Messaging API'
+                          : isDocker
+                          ? 'DevOps & Containerization'
+                          : isGlucoRag
+                          ? 'Flagship Case Study'
+                          : 'Backend REST API'}
                       </span>
                       
-                      {project.badge && (
+                      {isVexo ? (
+                        <>
+                          <span className="text-slate-300 dark:text-slate-700">|</span>
+                          <span className="inline-flex items-center gap-1.5 text-[11px] font-mono font-medium px-2.5 py-0.5 rounded-full bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border border-amber-300 dark:border-amber-800 shadow-sm">
+                            <span className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
+                            In Development
+                          </span>
+                        </>
+                      ) : project.badge ? (
                         <>
                           <span className="text-slate-300 dark:text-slate-700">|</span>
                           <span className="inline-flex items-center gap-1 text-[11px] font-mono font-medium px-2 py-0.5 rounded bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-200 dark:border-brand-800">
@@ -53,7 +70,7 @@ export const Projects: React.FC = () => {
                             {project.badge}
                           </span>
                         </>
-                      )}
+                      ) : null}
                       
                       <span className="text-slate-300 dark:text-slate-700">|</span>
                       <span className="text-xs font-mono text-slate-500 dark:text-slate-400">
@@ -76,11 +93,11 @@ export const Projects: React.FC = () => {
                         href={project.githubUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-slate-400 dark:hover:border-slate-600 text-xs font-mono text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white bg-slate-50 dark:bg-slate-800/80 transition-colors"
+                        className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-slate-400 dark:hover:border-slate-600 text-xs font-mono text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white bg-slate-50 dark:bg-slate-800/80 transition-colors shadow-sm"
                         title="View GitHub Repository"
                       >
-                        <Github className="w-3.5 h-3.5" />
-                        <span>Source</span>
+                        <Github className="w-3.5 h-3.5 text-brand-500" />
+                        <span>Source Code</span>
                       </a>
                     )}
 
@@ -134,7 +151,7 @@ export const Projects: React.FC = () => {
                 {project.keyFeatures && (
                   <div className="mb-6 space-y-2">
                     <h4 className="text-xs font-mono font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider">
-                      Key Implementation Features:
+                      Key Implementation Highlights:
                     </h4>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                       {project.keyFeatures.map((feat, featIdx) => (

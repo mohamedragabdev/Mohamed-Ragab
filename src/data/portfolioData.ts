@@ -65,12 +65,18 @@ export interface LeadershipItem {
   description: string;
   type: 'leadership' | 'certification' | 'honor';
 }
+
+export interface LanguageItem {
+  language: string;
+  proficiency: string;
+}
+
 export const personalInfo = {
   name: "Mohamed Ragab",
 
-  title: "Backend & Laravel Developer",
+  title: "Backend Developer | PHP | Laravel | REST APIs | MySQL",
 
-  subheadline: "Full-Stack Development + AI/RAG Engineering",
+  subheadline: "PHP • Laravel • REST APIs • MySQL",
 
   location: "Fayoum, Egypt",
 
@@ -82,84 +88,126 @@ export const personalInfo = {
 
   linkedin: "https://linkedin.com/in/mohamed-rragab",
 
-  heroH1: "Mohamed Ragab — Backend & Laravel Developer",
+  heroH1: "Mohamed Ragab",
 
-  heroSubheadline: "Full-Stack Development + AI/RAG Engineering",
+  heroSubheadline: "Backend Developer | PHP | Laravel | REST APIs | MySQL",
 
   heroSupporting:
-    "I build secure REST APIs, relational databases, and full-stack web applications with Laravel and PHP — extending my backend expertise into AI-powered systems through GlucoRAG, a medical RAG application backed by Supabase/pgvector.",
+    "Backend Developer specializing in PHP and Laravel, with hands-on experience designing REST APIs, relational database systems, and secure authentication and authorization layers. Currently building the backend of a healthcare startup from scratch; previously built and maintained a production healthcare platform using Laravel and MySQL.",
 
   positioningStatement:
-    "Laravel backend developer with hands-on experience building healthcare platforms, currently developing backend services for ADHD Compass and designing the backend architecture and vector-storage infrastructure of GlucoRAG, a medical RAG application.",
+    "Backend Developer specializing in PHP and Laravel, with hands-on experience designing REST APIs, relational database systems, and secure authentication and authorization layers. Currently building the backend of a healthcare startup from scratch; previously built and maintained a production healthcare platform using Laravel and MySQL. Experienced in database design, API design, application performance optimization, testing, and containerized development workflows with Docker and Kubernetes fundamentals.",
 
   aboutHighlights: [
     {
-      label: "Backend-First",
+      label: "Backend & APIs",
       desc: "PHP, Laravel, REST APIs, MySQL"
     },
     {
-      label: "Full-Stack Delivery",
-      desc: "End-to-end healthcare platform development"
+      label: "Healthcare Startups",
+      desc: "ADHD Compass & Shifago (Medicogeek)"
     },
     {
-      label: "Healthcare Focus",
-      desc: "Shifago & ADHD Compass platforms"
+      label: "Security & Auth",
+      desc: "Sanctum, RBAC, Gates, Policies & Rate Limiting"
     },
     {
-      label: "Backend Architecture",
-      desc: "Laravel, APIs, databases & pgvector"
+      label: "Architecture & DB",
+      desc: "Relational schemas, constraints & indexes"
     },
     {
-      label: "Engineering Foundation",
-      desc: "Al-Azhar EE (Electronics & Comms)"
+      label: "DevOps & Testing",
+      desc: "Docker, Kubernetes fundamentals, Pest & PHPUnit"
+    },
+    {
+      label: "Engineering",
+      desc: "Al-Azhar University EE (Electronics & Comms)"
     }
   ],
 
   aboutParagraphs: [
-    "I am a Backend and Laravel Developer focused on building secure REST APIs, relational database systems, and robust web applications with PHP and MySQL.",
+    "I am a Backend Developer specializing in PHP and Laravel, with hands-on experience designing REST APIs, relational database systems, and secure authentication and authorization layers.",
 
-    "I built Shifago end-to-end as its sole Full-Stack Developer, working across Laravel, Blade, JavaScript, Axios, authentication with Sanctum, real-time features with Reverb, and database design. I currently develop backend services for ADHD Compass, a healthcare consultation and support platform.",
+    "Currently, I am building the backend of a healthcare startup (ADHD Compass) from scratch using Laravel and PHP, designing core workflows, database schemas, and Sanctum/RBAC security controls. Previously, I built and maintained Shifago (originally developed as Medicogeek), an end-to-end healthcare platform using Laravel, PHP, MySQL, Blade, JavaScript, Bootstrap, and Axios.",
 
-    "My backend and systems work extends into AI-powered applications through GlucoRAG, a medical RAG system where I designed and built the Laravel backend, application database, and Supabase/pgvector vector-storage infrastructure, while developing the broader system with AI-assisted tooling.",
+    "My backend and systems work extends into AI-powered applications through GlucoRAG, a medical RAG application developed during AI Hackathon 2026 where I designed and implemented the Laravel backend architecture, REST APIs, conversation persistence, and decoupled queue processing.",
 
-    "I am currently studying Electrical Engineering (Electronics & Communications) at Al-Azhar University, where I apply an engineering-oriented approach to system design, problem solving, and building reliable software."
+    "I am pursuing a Bachelor's Degree in Electrical Engineering (Electronics & Communications) at Al-Azhar University (2023 – 2028), applying an engineering-first approach to system architecture, database optimization, and containerized development workflows with Docker and Kubernetes fundamentals."
   ]
 };
 export const skillsData: SkillCategory[] = [
   {
+    category: "Languages",
+    description: "Core programming and scripting languages",
+    skills: ["PHP", "JavaScript", "Python"]
+  },
+  {
     category: "Backend",
-    description: "Core server-side development, RESTful APIs, and microservices architecture",
-    skills: ["PHP", "Laravel", "REST APIs", "FastAPI (exposure via GlucoRAG)"]
+    description: "Server-side framework, RESTful API architecture, and endpoint design",
+    skills: ["Laravel", "REST APIs"]
   },
   {
-    category: "Databases & Storage",
-    description: "Relational schema design, vector indexing, and data modeling",
-    skills: ["MySQL", "PostgreSQL", "Supabase", "pgvector"]
+    category: "Laravel Ecosystem",
+    description: "Comprehensive Laravel architecture, service patterns, and event-driven systems",
+    skills: [
+      "Eloquent ORM",
+      "Form Requests",
+      "Services",
+      "Events & Listeners",
+      "Notifications",
+      "Queues",
+      "Laravel Sanctum",
+      "Laravel Reverb"
+    ]
   },
   {
-    category: "Auth & Security",
-    description: "Access control, token management, middleware, and request validation",
-    skills: ["Laravel Sanctum", "Authentication", "Authorization", "Middleware", "RBAC", "Rate Limiting"]
+    category: "Authentication & Authorization",
+    description: "Role-based access control, security middleware, token auth, and endpoint rate limiting",
+    skills: [
+      "Authentication",
+      "Authorization",
+      "Middleware",
+      "RBAC",
+      "Gates & Policies",
+      "Rate Limiting"
+    ]
   },
   {
-    category: "Real-Time",
-    description: "Event broadcasting and WebSocket communication",
-    skills: ["Laravel Reverb"]
+    category: "Databases",
+    description: "Relational database schema design, indexing, relationships, and constraints",
+    skills: ["MySQL", "SQL"]
   },
   {
-    category: "AI / RAG",
-    description: "Retrieval pipelines, embeddings, deterministic citation, and scope enforcement",
-    skills: ["Retrieval-Augmented Generation", "LangChain", "Embeddings", "Vector Search", "Citation & Grounding", "LLM Integration"]
+    category: "Testing",
+    description: "Automated unit and feature testing for API endpoints and business logic",
+    skills: ["Testing Fundamentals", "Laravel/PHP Testing", "Pest", "PHPUnit"]
   },
   {
-    category: "Frontend",
-    description: "Client-side interfaces, responsive styling, and modern UI components",
-    skills: ["Blade", "JavaScript", "React", "TypeScript", "Bootstrap", "Tailwind CSS", "Axios"]
+    category: "DevOps & Infrastructure",
+    description: "Containerized environments, multi-service orchestration, and Kubernetes cluster fundamentals",
+    skills: [
+      "Docker",
+      "Dockerfile",
+      "Docker Compose",
+      "Kubernetes Fundamentals",
+      "Minikube"
+    ]
   },
   {
-    category: "Tools & DevOps",
-    description: "Version control, environment orchestration, and development toolchain",
-    skills: ["Git", "GitHub", "Linux", "Postman", "Composer", "Vite"]
+    category: "Engineering",
+    description: "Clean architecture, robust input validation, error handling, and performance optimization",
+    skills: [
+      "Database Design",
+      "API Design",
+      "Validation",
+      "Error Handling",
+      "Performance Optimization"
+    ]
+  },
+  {
+    category: "Tools",
+    description: "Version control, code collaboration, and Linux server environments",
+    skills: ["Git", "GitHub", "Linux"]
   }
 ];
 
@@ -169,104 +217,187 @@ export const experienceData: Experience[] = [
     role: "Backend Developer",
     period: "June 2026 – Present",
     location: "Cairo, Egypt",
+    ownershipNote: "Backend Startup from Scratch",
+    technologies: [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Laravel Sanctum",
+      "REST APIs",
+      "Laravel Reverb",
+      "RBAC",
+      "Gates & Policies",
+      "Git",
+      "Linux"
+    ],
     description: [
-      "Developing backend functionality for a healthcare platform focused on ADHD medical consultation and support services.",
-      "Collaborating on service logic, API endpoints, and healthcare data workflows to support clinician and patient interactions."
+      "Building the backend of a healthcare startup from scratch using Laravel and PHP.",
+      "Designing and implementing REST APIs and backend services supporting core healthcare workflows.",
+      "Designing relational database schemas, relationships, constraints, indexes, and data ownership rules.",
+      "Implementing authentication and authorization using Laravel Sanctum, middleware, role-based access control (RBAC), Gates, and Policies.",
+      "Structuring backend business logic using Form Requests, Services, Models, Events, Listeners, and other Laravel components.",
+      "Implementing validation, error handling, security controls, and rate limiting across backend API endpoints.",
+      "Developing real-time functionality using Laravel Reverb where required.",
+      "Testing, debugging, and optimizing backend functionality, database queries, and application performance.",
+      "Managing source code and development workflow using Git, GitHub, and Linux."
     ]
   },
   {
     company: "Shifago",
     role: "Full-Stack Laravel Developer",
-    period: "Oct 2025 – Present",
+    period: "October 2025 – June 2026",
     location: "Egypt",
     liveUrl: "https://shifago.health",
-    ownershipNote: "Sole Full-Stack Developer",
-    capabilities: ["Backend API", "Blade & JS Frontend", "MySQL Schema", "Sanctum Auth", "Reverb Real-Time"],
-    technologies: ["Laravel", "PHP", "MySQL", "Blade", "Bootstrap", "JavaScript", "Axios", "Laravel Sanctum", "Laravel Reverb", "Git"],
+    ownershipNote: "Formerly Medicogeek",
+    capabilities: [
+      "REST APIs & Services",
+      "Blade & JS Views",
+      "MySQL Relational Schema",
+      "Sanctum Auth & RBAC",
+      "Reverb Real-Time"
+    ],
+    technologies: [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Blade",
+      "JavaScript",
+      "Bootstrap",
+      "Axios",
+      "Laravel Sanctum",
+      "Laravel Reverb",
+      "Git",
+      "GitHub"
+    ],
     description: [
-      "Built and maintain a full-stack healthcare and home medical care platform end-to-end using Laravel, PHP, MySQL, Blade, JavaScript, Bootstrap, and Axios.",
-      "Designed backend REST APIs, relational database schema, and dashboard functionality supporting healthcare service workflows.",
-      "Implemented secure authentication and authorization with Laravel Sanctum and real-time live event updates with Laravel Reverb.",
-      "Optimized database queries, indexes, and application performance while managing source code and releases via Git and GitHub."
+      "Built and maintained a healthcare platform (originally developed as Medicogeek, later transformed into Shifago) using Laravel, PHP, MySQL, Blade, JavaScript, Bootstrap, and Axios.",
+      "Designed and implemented REST APIs, database schemas, and dashboard functionality supporting healthcare service workflows.",
+      "Implemented authentication and authorization using Laravel Sanctum and backend authorization logic.",
+      "Developed real-time features using Laravel Reverb and integrated frontend interfaces with backend APIs.",
+      "Optimized database queries and application performance while improving maintainability using Laravel best practices and clean architecture.",
+      "Diagnosed and resolved application issues; delivered new features and maintenance improvements throughout the project.",
+      "Used Git and GitHub for source-code management and development workflow."
     ]
   }
 ];
 
 export const projectsData: Project[] = [
   {
-    id: "glucorag",
-    title: "GlucoRAG",
-    tagline: "Medical RAG system for Type 2 Diabetes screening guidance with Supabase/pgvector & Laravel",
-    role: "System Architect & Backend Owner",
-    ownership: "Architect & Laravel Backend Owner (FastAPI/React AI-assisted via Antigravity)",
-    problem: "Primary-care clinicians need fast, guideline-grounded answers about Type 2 Diabetes screening without risking hallucinated medical claims or unverifiable recommendations.",
-    solution: "A medical RAG system that answers screening questions strictly from an ingested, curated guideline corpus, with mandatory citations and hard refusal rules for diagnosis/treatment/emergency requests.",
-    technologies: ["Laravel", "PHP", "MySQL", "Sanctum", "FastAPI", "LangChain", "Supabase", "pgvector", "React", "TypeScript", "OpenRouter"],
+    id: "vexo",
+    title: "Vexo — RESTful Messaging API",
+    tagline: "RESTful messaging API with phone registration, Sanctum auth, Laravel Policies, and Reverb broadcasting",
+    role: "Backend Developer",
+    ownership: "Backend Developer",
+    problem: "Real-time communication platforms require secure phone-based token authentication, granular participant authorization, and robust message state management with rate limiting.",
+    solution: "Developed a RESTful messaging API with phone-number-based registration and Sanctum personal access token authentication, conversation/message workflows with Laravel Policies and participant-based authorization, sent/received/seen message state lifecycle with initial private-channel broadcasting via Laravel Reverb, and automated Pest/PHPUnit test suites.",
+    technologies: [
+      "PHP 8.5",
+      "Laravel 13",
+      "MySQL",
+      "Laravel Sanctum",
+      "Laravel Policies",
+      "RESTful API",
+      "Pest",
+      "PHPUnit",
+      "Laravel Reverb",
+      "Git",
+      "GitHub"
+    ],
     category: "featured",
-    badge: "AI Hackathon 2026 Project",
-    githubUrl: "https://github.com/mohamedragabdev/glucoRag",
-    caseStudyId: "glucorag",
+    badge: "In Development",
+    githubUrl: "https://github.com/mohamedragabdev/vexo",
     keyFeatures: [
-      "Strict guideline-grounded screening retrieval (ADA & USPSTF corpus)",
-      "Deterministic citation objects derived from retrieval metadata",
-      "Fail-closed safety policy (refuses diagnosis, treatment, emergency, out-of-scope)",
-      "Decoupled asynchronous queue job architecture (ProcessRagMessageJob)",
-      "Separated relational application DB (MySQL) and vector index store (Supabase/pgvector)"
+      "Phone-number-based registration and Sanctum personal access token authentication",
+      "Conversation and message workflows with Laravel Policies, ownership checks, and participant-based authorization",
+      "Sent, received, and seen message state lifecycle with initial private-channel broadcasting via Laravel Reverb",
+      "Applied endpoint rate limiting, automated Pest/PHPUnit tests for core auth & conversation workflows, and API/DB documentation"
     ]
   },
   {
-    id: "shifago",
-    title: "Shifago",
-    tagline: "Full-Stack Laravel Healthcare & Home Medical Care Platform",
-    role: "Sole Full-Stack Developer",
-    ownership: "Sole developer — complete end-to-end design, backend, frontend, and deployment",
-    problem: "Patients and families require a dependable, accessible platform to request and manage home healthcare and medical consultation services.",
-    solution: "A comprehensive full-stack Laravel healthcare application featuring secure role-based portals, booking management, real-time notifications via Reverb, and responsive dashboards.",
-    technologies: ["Laravel", "PHP", "MySQL", "Blade", "Bootstrap", "JavaScript", "Axios", "Sanctum", "Reverb"],
+    id: "docker-kubernetes",
+    title: "Docker & Kubernetes Hands-On",
+    tagline: "Hands-on containerization and Kubernetes cluster orchestration for Laravel & MySQL",
+    role: "DevOps & Infrastructure",
+    ownership: "DevOps & Infrastructure Project",
+    problem: "Modern production applications require reproducible containerized development environments and scalable, self-healing cluster orchestration.",
+    solution: "Built a hands-on learning project covering Docker images, containers, Dockerfiles, Docker Compose networking, volumes, and containerized Laravel/MySQL development with Kubernetes Deployments, ReplicaSets, Pods, Services, scaling, self-healing, rolling updates, and rollbacks on Minikube.",
+    technologies: [
+      "Docker",
+      "Dockerfile",
+      "Docker Compose",
+      "Kubernetes",
+      "Minikube",
+      "Linux",
+      "Git",
+      "GitHub"
+    ],
     category: "featured",
-    badge: "Production Platform",
-    liveUrl: "https://shifago.health",
+    badge: "DevOps & Infrastructure",
+    githubUrl: "https://github.com/mohamedragabdev/docker-containers",
     keyFeatures: [
-      "End-to-end full-stack platform built entirely from scratch",
-      "Healthcare service scheduling, provider workflows, and administrative dashboards",
-      "Laravel Sanctum token authentication & role-based access control",
-      "Real-time event broadcasting powered by Laravel Reverb",
-      "Relational schema design with optimized queries and indexes"
+      "Containerized Laravel application with separate MySQL service, shared network, bind mount, and persistent database volume",
+      "Practiced Kubernetes Deployments, ReplicaSets, Pods, Services, labels/selectors, scaling, self-healing, and NodePort networking (with Minikube port mapping)",
+      "Practiced Kubernetes rolling updates, diagnosed image-pull failures, inspected rollout history and revisions, and performed deployment rollbacks",
+      "Documented practical workflows, Kubernetes manifests, and commands in a public GitHub repository"
+    ]
+  },
+  {
+    id: "glucorag",
+    title: "GlucoRAG — Medical RAG Application",
+    tagline: "Medical RAG system for Type 2 Diabetes screening guidance with Laravel API & Supabase/pgvector",
+    role: "Backend Architect & Developer",
+    ownership: "Backend Architecture & Service Integration",
+    problem: "Primary-care clinicians need fast, guideline-grounded answers about Type 2 Diabetes screening without risking hallucinated medical claims or unverifiable recommendations.",
+    solution: "Designed and implemented the Laravel backend architecture for a medical RAG application: built REST APIs, Sanctum authentication and authorization, conversation/message persistence, citation storage, and asynchronous queue-based processing connecting to an external RAG service.",
+    technologies: [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Laravel Sanctum",
+      "FastAPI",
+      "LangChain",
+      "Supabase",
+      "pgvector",
+      "React",
+      "TypeScript"
+    ],
+    category: "featured",
+    badge: "AI Hackathon 2026",
+    githubUrl: "https://github.com/mohamedragabdev/glucoRag",
+    caseStudyId: "glucorag",
+    keyFeatures: [
+      "REST APIs, Sanctum authentication and authorization, conversation and message persistence, and citation storage",
+      "Relational database schema with relationships, foreign keys, indexes, and cascading delete behavior",
+      "Asynchronous queue-based processing to integrate the Laravel backend with an external RAG service",
+      "Multi-service system architecture collaborating with FastAPI, LangChain, React/TypeScript, and Supabase/pgvector"
     ]
   },
   {
     id: "ecommerce-api",
     title: "E-Commerce RESTful API",
     tagline: "Layered role-based e-commerce backend with Sanctum authentication",
-    role: "Sole Developer",
-    ownership: "Sole developer",
+    role: "Backend Developer",
+    ownership: "Backend Developer",
     problem: "Modern e-commerce applications require strict separation of concerns, robust authorization (Admin/Seller/Customer), and automated transactional workflows.",
-    solution: "A production-structured REST API implementing a layered architecture (Controllers → Form Requests → Services → Models) with token authentication, shopping cart, order processing, and event-driven email notifications.",
-    technologies: ["Laravel", "PHP", "MySQL", "Laravel Sanctum", "Form Requests", "Service Layer", "Events & Listeners"],
+    solution: "Built a Laravel RESTful API with role-based access control for Admin, Seller, and Customer roles. Implemented product and category management, shopping cart, and order management using a layered Controllers → Form Requests → Services → Models architecture with Sanctum authentication and event-driven email notifications.",
+    technologies: [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Laravel Sanctum",
+      "Form Requests",
+      "Service Layer",
+      "Events & Listeners",
+      "Git"
+    ],
     category: "featured",
+    badge: "Layered Backend API",
     githubUrl: "https://github.com/mohamedragabdev/ecommerce-api",
     keyFeatures: [
-      "Layered architecture: Controllers → Form Requests → Service Layer → Eloquent Models",
-      "Role-based access control (Admin, Seller, Customer) via Sanctum",
-      "Event/Listener architecture for automated order notifications and emails",
-      "Database seeders and factories for reproducible testing and staging"
-    ]
-  },
-  {
-    id: "taskaty",
-    title: "Taskaty",
-    tagline: "Task management web application with priority tracking and category filters",
-    role: "Sole Developer",
-    ownership: "Sole developer",
-    problem: "Users need an intuitive tool to organize daily workloads with clear prioritization, categories, and completion tracking.",
-    solution: "A clean task management web application with user authentication, comprehensive CRUD operations, category segmentation, and priority workflows.",
-    technologies: ["Laravel", "PHP", "MySQL", "Blade", "Bootstrap"],
-    category: "secondary",
-    githubUrl: "https://github.com/mohamedragabdev/taskaty",
-    keyFeatures: [
-      "Secure user authentication and task isolation",
-      "Categorized task organization with priority-level filters",
-      "Dynamic status updates and clean Blade-rendered UI"
+      "Role-based access control (Admin, Seller, Customer) via Laravel Sanctum",
+      "Layered architecture: Controllers → Form Requests → Services → Models architecture",
+      "Event/listener-based email notifications, form request validation, model factories, and database seeders",
+      "Product, category, shopping cart, and order management endpoints with structured error handling"
     ]
   }
 ];
@@ -279,7 +410,7 @@ export const glucoRagDetails = {
   hackathonInfo: {
     title: "AI Hackathon 2026",
     role: "Participant",
-    period: "August 2026",
+    period: "August 16–20, 2026",
     partners: "CREATIVA Innovation Hubs, Orange Digital Center Egypt, ITIDA, TIEC, and INSTANT Software Solutions",
     description: "GlucoRAG was engineered as the hands-on project developed during the AI Hackathon 2026 program."
   },
@@ -491,11 +622,11 @@ export const architectureNodes: ArchitectureNode[] = [
 export const educationData: Education[] = [
   {
     institution: "Al-Azhar University",
-    degree: "Bachelor of Science in Electrical Engineering",
-    department: "Electronics and Communications Engineering",
-    period: "Oct 2023 – July 2028 (Expected)",
-    location: "Cairo / Egypt",
-    notes: "Rigorous analytical and engineering curriculum covering digital systems, signal processing, algorithms, computer architecture, and mathematical foundations."
+    degree: "Bachelor's Degree, Electrical Engineering",
+    department: "Electronics & Communications",
+    period: "October 2023 – July 2028",
+    location: "Cairo, Egypt",
+    notes: "Rigorous engineering curriculum covering digital systems, signal processing, communications, algorithms, computer architecture, and analytical problem solving applied to backend systems."
   }
 ];
 
@@ -503,36 +634,35 @@ export const leadershipData: LeadershipItem[] = [
   {
     title: "President",
     organization: "Hult Prize Al-Azhar University Team",
-    period: "Oct 2025 – Feb 2026",
-    description: "Led the university chapter for the global social entrepreneurship competition; directed executive committee, team coordination, and on-campus program execution.",
+    period: "October 2025 – February 2026",
+    description: "Led recruitment, team development, and organizational activities.",
     type: "leadership"
   },
   {
-    title: "Campus Director (HR & Organizing Committee)",
-    organization: "Hult Prize Al-Azhar University",
-    period: "Jun 2025 – Oct 2025",
-    description: "Managed team recruitment, member onboarding, organizational logistics, and operational planning for university events.",
-    type: "leadership"
+    title: "AI Hackathon 2026",
+    organization: "AI Development Program (CREATIVA / ODC / ITIDA / TIEC / INSTANT)",
+    period: "August 16–20, 2026",
+    description: "Participated in a hands-on AI development program focused on LLMs, Retrieval-Augmented Generation, embeddings, and vector databases, and developed GlucoRAG as the project.",
+    type: "honor"
   },
   {
     title: "Vital Training Program",
     organization: "Vital Training Initiative",
     period: "Completed",
-    description: "Scored 92% (Ranked 5th in the Governorate) across rigorous problem solving, communication, and technical development tracks.",
+    description: "Scored 92% (Ranked 5th in Governorate) across rigorous problem solving, communication, and technical development tracks.",
     type: "honor"
   },
   {
-    title: "Tech Nights Bootcamp",
-    organization: "Technology Development Programs",
+    title: "Participation Certificate",
+    organization: "Tech Nights Bootcamp",
     period: "Completed",
     description: "Participated in intensive engineering workshops focusing on software architecture, collaboration, and modern development workflows.",
     type: "certification"
-  },
-  {
-    title: "Student Conference Participation",
-    organization: "Faculty of Engineering (Electrical Department), Al-Azhar University",
-    period: "Participated",
-    description: "Participated in annual engineering conferences engaging in electronics, communications, and computational systems discussions.",
-    type: "certification"
   }
+];
+
+export const languagesData: LanguageItem[] = [
+  { language: "Arabic", proficiency: "Native or Bilingual" },
+  { language: "English", proficiency: "Professional Working" },
+  { language: "German", proficiency: "Limited Working" }
 ];

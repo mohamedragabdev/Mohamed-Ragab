@@ -29,7 +29,7 @@ export const Hero: React.FC = () => {
             {/* Status & Location Pill */}
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80 text-xs font-mono text-slate-700 dark:text-slate-300">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-              <span>Available for Backend &amp; Full-Stack Roles</span>
+              <span>Available for Backend &amp; Laravel Roles</span>
               <span className="text-slate-300 dark:text-slate-600">|</span>
               <span className="inline-flex items-center gap-1 text-slate-500 dark:text-slate-400">
                 <MapPin className="w-3 h-3" />
@@ -60,11 +60,11 @@ export const Hero: React.FC = () => {
               </span>
               <span className="px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/70 flex items-center gap-1.5">
                 <Database className="w-3.5 h-3.5 text-brand-500" />
-                MySQL &amp; Supabase/pgvector
+                MySQL Relational Databases
               </span>
               <span className="px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/70 flex items-center gap-1.5">
                 <Cpu className="w-3.5 h-3.5 text-brand-500" />
-                Medical RAG Architecture
+                Docker &amp; Kubernetes Workflows
               </span>
             </div>
 
@@ -201,7 +201,7 @@ export const Hero: React.FC = () => {
               {/* Engineering Orbit Tag */}
               <div className="absolute -bottom-3 -right-3 px-3 py-1 rounded-md bg-white dark:bg-bg-dark-card border border-slate-200 dark:border-slate-800 shadow-md text-[11px] font-mono text-slate-600 dark:text-slate-300 flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-brand-500 animate-pulse" />
-                <span>Laravel + RAG</span>
+                <span>Backend • Laravel • APIs</span>
               </div>
             </div>
           </div>
