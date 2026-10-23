@@ -92,7 +92,7 @@ export const Contact: React.FC = () => {
                   <h3 className="text-xs font-bold text-slate-900 dark:text-white">
                     LinkedIn Profile
                   </h3>
-                  <p className="text-xs font-mono text-slate-500">linkedin.com/in/mohamed-rragab</p>
+                  <p className="text-xs font-mono text-slate-500">linkedin.com/in/mohamed-r-ragab</p>
                 </div>
               </div>
               <ArrowRight className="w-4 h-4 text-blue-600 dark:text-blue-400 group-hover:translate-x-1 transition-transform" />

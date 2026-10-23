@@ -42,7 +42,7 @@ Verified facts to use, sourced from CV (`Mohamed_Ragab_CV.docx`), LinkedIn expor
 - Location: Fayoum, Egypt
 - Phone: +20 110 296 0969
 - Email: mohammed.ragab.business@gmail.com
-- LinkedIn: linkedin.com/in/mohamed-rragab
+- LinkedIn: linkedin.com/in/mohamed-r-ragab
 - GitHub: github.com/mohamedragabdev
 
 **Education:** Al-Azhar University — Bachelor's, Electrical Engineering (Electronics & Communications), Oct 2023 – July 2028.

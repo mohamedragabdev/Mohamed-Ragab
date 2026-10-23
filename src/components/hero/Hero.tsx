@@ -112,7 +112,7 @@ export const Hero: React.FC = () => {
                   rel="noopener noreferrer"
                   className="p-2.5 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 hover:border-slate-400 dark:hover:border-slate-600 bg-white dark:bg-bg-dark-elevated transition-colors"
                   aria-label="LinkedIn Profile"
-                  title="LinkedIn: mohamed-rragab"
+                  title="LinkedIn: mohamed-r-ragab"
                 >
                   <Linkedin className="w-4 h-4" />
                 </a>

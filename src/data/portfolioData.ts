@@ -86,7 +86,7 @@ export const personalInfo = {
 
   github: "https://github.com/mohamedragabdev",
 
-  linkedin: "https://linkedin.com/in/mohamed-rragab",
+  linkedin: "https://linkedin.com/in/mohamed-r-ragab",
 
   heroH1: "Mohamed Ragab",
 
