@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Linkedin, Github, MapPin, Send, Copy, CheckCircle2, MessageSquare, ArrowRight } from 'lucide-react';
+import { Mail, Linkedin, Github, MapPin, Phone, Send, Copy, CheckCircle2, MessageSquare, ArrowRight } from 'lucide-react';
 import { personalInfo } from '../../data/portfolioData';
 
 export const Contact: React.FC = () => {
@@ -76,6 +76,25 @@ export const Contact: React.FC = () => {
                 {personalInfo.email}
               </a>
             </div>
+
+            {/* Phone Card */}
+            <a
+              href={`tel:${personalInfo.phone.replace(/\s/g, '')}`}
+              className="p-5 rounded-2xl bg-white dark:bg-bg-dark-card border border-slate-200 dark:border-slate-800 shadow-sm hover:border-brand-500/60 dark:hover:border-brand-500/60 transition-all flex items-center justify-between group block"
+            >
+              <div className="flex items-center gap-3">
+                <div className="w-8 h-8 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+                  <Phone className="w-4 h-4" />
+                </div>
+                <div>
+                  <h3 className="text-xs font-bold text-slate-900 dark:text-white">
+                    Phone
+                  </h3>
+                  <p className="text-xs font-mono text-slate-500">{personalInfo.phone}</p>
+                </div>
+              </div>
+              <ArrowRight className="w-4 h-4 text-emerald-600 dark:text-emerald-400 group-hover:translate-x-1 transition-transform" />
+            </a>
 
             {/* LinkedIn Card */}
             <a

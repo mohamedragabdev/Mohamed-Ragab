@@ -164,8 +164,6 @@ export const Hero: React.FC = () => {
                         const target = e.currentTarget;
                         if (target.src.endsWith('/profile-photo.png')) {
                           target.src = '/assets/profile-photo.png';
-                        } else if (target.src.endsWith('/assets/profile-photo.png')) {
-                          target.src = '/assets/profile-photo.jpg';
                         } else {
                           setPhotoExists(false);
                         }

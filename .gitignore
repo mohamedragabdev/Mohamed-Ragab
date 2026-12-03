@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# production build output (rebuilt by `npm run build`; Vercel builds from source)
+dist/
+dist-ssr/
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+
+# editor / OS
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+*.local

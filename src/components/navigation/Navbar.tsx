@@ -16,7 +16,7 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, setDarkMode }) => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 40);
 
-      const sections = ['about', 'skills', 'experience', 'projects', 'glucorag', 'architecture', 'education', 'contact'];
+      const sections = ['about', 'skills', 'experience', 'projects', 'glucorag', 'architecture', 'github', 'education', 'leadership', 'contact'];
       const scrollPosition = window.scrollY + 200;
 
       for (const section of sections) {
@@ -43,7 +43,9 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, setDarkMode }) => {
     { name: 'Projects', href: '#projects' },
     { name: 'GlucoRAG', href: '#glucorag' },
     { name: 'Architecture', href: '#architecture' },
+    { name: 'GitHub', href: '#github' },
     { name: 'Education', href: '#education' },
+    { name: 'Leadership', href: '#leadership' },
     { name: 'Contact', href: '#contact' },
   ];
 

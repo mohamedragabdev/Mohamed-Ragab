@@ -16,8 +16,25 @@ import {
 } from 'lucide-react';
 import { glucoRagDetails } from '../../data/portfolioData';
 
+const tabOrder = ['pipeline', 'backend', 'database', 'safety', 'evaluation'] as const;
+type TabKey = (typeof tabOrder)[number];
+
 export const GlucoRagCaseStudy: React.FC = () => {
-  const [activeTab, setActiveTab] = useState<'pipeline' | 'backend' | 'database' | 'safety' | 'evaluation'>('pipeline');
+  const [activeTab, setActiveTab] = useState<TabKey>('pipeline');
+
+  const handleTabKeyDown = (e: React.KeyboardEvent, current: TabKey) => {
+    const idx = tabOrder.indexOf(current);
+    let next: TabKey | null = null;
+    if (e.key === 'ArrowRight') next = tabOrder[(idx + 1) % tabOrder.length];
+    else if (e.key === 'ArrowLeft') next = tabOrder[(idx - 1 + tabOrder.length) % tabOrder.length];
+    else if (e.key === 'Home') next = tabOrder[0];
+    else if (e.key === 'End') next = tabOrder[tabOrder.length - 1];
+    if (next) {
+      e.preventDefault();
+      setActiveTab(next);
+      document.getElementById(`glucorag-tab-${next}`)?.focus();
+    }
+  };
 
   return (
     <section id="glucorag" className="py-24">
@@ -153,8 +170,14 @@ export const GlucoRagCaseStudy: React.FC = () => {
         {/* Deep Dive Tabs: Pipeline | Backend | Database | Safety | Evaluation */}
         <div className="space-y-6">
           {/* Tab Selection */}
-          <div className="flex flex-wrap gap-2 p-1.5 rounded-xl bg-slate-100 dark:bg-bg-dark-elevated border border-slate-200 dark:border-slate-800">
+          <div role="tablist" aria-label="GlucoRAG case study sections" className="flex flex-wrap gap-2 p-1.5 rounded-xl bg-slate-100 dark:bg-bg-dark-elevated border border-slate-200 dark:border-slate-800">
             <button
+              role="tab"
+              id="glucorag-tab-pipeline"
+              aria-selected={activeTab === 'pipeline'}
+              aria-controls="glucorag-panel-pipeline"
+              tabIndex={activeTab === 'pipeline' ? 0 : -1}
+              onKeyDown={(e) => handleTabKeyDown(e, 'pipeline')}
               onClick={() => setActiveTab('pipeline')}
               className={`px-4 py-2 rounded-lg text-xs font-mono font-medium transition-all ${
                 activeTab === 'pipeline'
@@ -166,6 +189,12 @@ export const GlucoRagCaseStudy: React.FC = () => {
             </button>
 
             <button
+              role="tab"
+              id="glucorag-tab-backend"
+              aria-selected={activeTab === 'backend'}
+              aria-controls="glucorag-panel-backend"
+              tabIndex={activeTab === 'backend' ? 0 : -1}
+              onKeyDown={(e) => handleTabKeyDown(e, 'backend')}
               onClick={() => setActiveTab('backend')}
               className={`px-4 py-2 rounded-lg text-xs font-mono font-medium transition-all ${
                 activeTab === 'backend'
@@ -177,6 +206,12 @@ export const GlucoRagCaseStudy: React.FC = () => {
             </button>
 
             <button
+              role="tab"
+              id="glucorag-tab-database"
+              aria-selected={activeTab === 'database'}
+              aria-controls="glucorag-panel-database"
+              tabIndex={activeTab === 'database' ? 0 : -1}
+              onKeyDown={(e) => handleTabKeyDown(e, 'database')}
               onClick={() => setActiveTab('database')}
               className={`px-4 py-2 rounded-lg text-xs font-mono font-medium transition-all ${
                 activeTab === 'database'
@@ -188,6 +223,12 @@ export const GlucoRagCaseStudy: React.FC = () => {
             </button>
 
             <button
+              role="tab"
+              id="glucorag-tab-safety"
+              aria-selected={activeTab === 'safety'}
+              aria-controls="glucorag-panel-safety"
+              tabIndex={activeTab === 'safety' ? 0 : -1}
+              onKeyDown={(e) => handleTabKeyDown(e, 'safety')}
               onClick={() => setActiveTab('safety')}
               className={`px-4 py-2 rounded-lg text-xs font-mono font-medium transition-all ${
                 activeTab === 'safety'
@@ -199,6 +240,12 @@ export const GlucoRagCaseStudy: React.FC = () => {
             </button>
 
             <button
+              role="tab"
+              id="glucorag-tab-evaluation"
+              aria-selected={activeTab === 'evaluation'}
+              aria-controls="glucorag-panel-evaluation"
+              tabIndex={activeTab === 'evaluation' ? 0 : -1}
+              onKeyDown={(e) => handleTabKeyDown(e, 'evaluation')}
               onClick={() => setActiveTab('evaluation')}
               className={`px-4 py-2 rounded-lg text-xs font-mono font-medium transition-all ${
                 activeTab === 'evaluation'
@@ -212,7 +259,7 @@ export const GlucoRagCaseStudy: React.FC = () => {
 
           {/* Tab 1: RAG Pipeline */}
           {activeTab === 'pipeline' && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 animate-in fade-in duration-200">
+            <div role="tabpanel" id="glucorag-panel-pipeline" aria-labelledby="glucorag-tab-pipeline" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 animate-in fade-in duration-200">
               {glucoRagDetails.pipelineSteps.map((step) => (
                 <div
                   key={step.step}
@@ -237,7 +284,7 @@ export const GlucoRagCaseStudy: React.FC = () => {
 
           {/* Tab 2: Backend & Queue */}
           {activeTab === 'backend' && (
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 animate-in fade-in duration-200">
+            <div role="tabpanel" id="glucorag-panel-backend" aria-labelledby="glucorag-tab-backend" className="grid grid-cols-1 md:grid-cols-3 gap-4 animate-in fade-in duration-200">
               {glucoRagDetails.backendHighlights.map((hl, i) => (
                 <div
                   key={i}
@@ -259,7 +306,7 @@ export const GlucoRagCaseStudy: React.FC = () => {
 
           {/* Tab 3: Dual Database Architecture */}
           {activeTab === 'database' && (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 animate-in fade-in duration-200">
+            <div role="tabpanel" id="glucorag-panel-database" aria-labelledby="glucorag-tab-database" className="grid grid-cols-1 md:grid-cols-2 gap-6 animate-in fade-in duration-200">
               {/* MySQL App DB */}
               <div className="p-6 rounded-xl bg-white dark:bg-bg-dark-card border border-sky-200 dark:border-sky-900/60 shadow-sm space-y-4">
                 <div className="flex items-start justify-between">
@@ -348,7 +395,7 @@ export const GlucoRagCaseStudy: React.FC = () => {
 
           {/* Tab 4: Safety */}
           {activeTab === 'safety' && (
-            <div className="p-6 rounded-2xl bg-white dark:bg-bg-dark-card border border-slate-200 dark:border-slate-800 space-y-4 animate-in fade-in duration-200">
+            <div role="tabpanel" id="glucorag-panel-safety" aria-labelledby="glucorag-tab-safety" className="p-6 rounded-2xl bg-white dark:bg-bg-dark-card border border-slate-200 dark:border-slate-800 space-y-4 animate-in fade-in duration-200">
               <div className="flex items-center gap-2 text-rose-600 dark:text-rose-400">
                 <ShieldAlert className="w-5 h-5" />
                 <h4 className="text-sm font-bold font-mono uppercase tracking-wide">
@@ -384,7 +431,7 @@ export const GlucoRagCaseStudy: React.FC = () => {
 
           {/* Tab 5: Evaluation */}
           {activeTab === 'evaluation' && (
-            <div className="p-6 rounded-2xl bg-white dark:bg-bg-dark-card border border-slate-200 dark:border-slate-800 space-y-4 animate-in fade-in duration-200">
+            <div role="tabpanel" id="glucorag-panel-evaluation" aria-labelledby="glucorag-tab-evaluation" className="p-6 rounded-2xl bg-white dark:bg-bg-dark-card border border-slate-200 dark:border-slate-800 space-y-4 animate-in fade-in duration-200">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                 <h4 className="text-sm font-bold font-mono uppercase tracking-wide text-slate-900 dark:text-white">
                   Evaluation Framework &amp; Validation Dimensions

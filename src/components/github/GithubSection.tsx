@@ -5,18 +5,18 @@ import { personalInfo } from '../../data/portfolioData';
 export const GithubSection: React.FC = () => {
   const repositories = [
     {
+      name: 'ecommerce-api',
+      url: 'https://github.com/mohamedragabdev/ecommerce-api',
+      description: 'Role-based e-commerce REST API with layered architecture (Controllers → Form Requests → Services → Models), Sanctum auth, and event notifications.',
+      tech: ['PHP', 'Laravel', 'MySQL', 'Sanctum', 'REST API'],
+      badge: 'Backend API'
+    },
+    {
       name: 'vexo',
       url: 'https://github.com/mohamedragabdev/vexo',
       description: 'RESTful messaging API with phone-number registration, Sanctum token authentication, Laravel Policies, message state transitions, and Reverb broadcasting.',
       tech: ['PHP 8.5', 'Laravel 13', 'MySQL', 'Sanctum', 'Pest', 'Reverb'],
       badge: 'In Development'
-    },
-    {
-      name: 'docker-containers',
-      url: 'https://github.com/mohamedragabdev/docker-containers',
-      description: 'Hands-on containerization and Kubernetes cluster orchestration workflows for Laravel and MySQL stacks on Minikube.',
-      tech: ['Docker', 'Docker Compose', 'Kubernetes', 'Minikube', 'Linux'],
-      badge: 'DevOps'
     },
     {
       name: 'glucoRag',
@@ -26,11 +26,11 @@ export const GithubSection: React.FC = () => {
       badge: 'AI Hackathon 2026'
     },
     {
-      name: 'ecommerce-api',
-      url: 'https://github.com/mohamedragabdev/ecommerce-api',
-      description: 'Role-based e-commerce REST API with layered architecture (Controllers → Form Requests → Services → Models), Sanctum auth, and event notifications.',
-      tech: ['PHP', 'Laravel', 'MySQL', 'Sanctum', 'REST API'],
-      badge: 'Backend API'
+      name: 'docker-containers',
+      url: 'https://github.com/mohamedragabdev/docker-containers',
+      description: 'Hands-on containerization and Kubernetes cluster orchestration workflows for Laravel and MySQL stacks on Minikube.',
+      tech: ['Docker', 'Docker Compose', 'Kubernetes', 'Minikube', 'Linux'],
+      badge: 'DevOps'
     }
   ];
 

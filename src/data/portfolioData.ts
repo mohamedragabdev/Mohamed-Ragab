@@ -164,8 +164,6 @@ export const skillsData: SkillCategory[] = [
     category: "Authentication & Authorization",
     description: "Role-based access control, security middleware, token auth, and endpoint rate limiting",
     skills: [
-      "Authentication",
-      "Authorization",
       "Middleware",
       "RBAC",
       "Gates & Policies",
@@ -180,7 +178,7 @@ export const skillsData: SkillCategory[] = [
   {
     category: "Testing",
     description: "Automated unit and feature testing for API endpoints and business logic",
-    skills: ["Testing Fundamentals", "Laravel/PHP Testing", "Pest", "PHPUnit"]
+    skills: ["Pest", "PHPUnit"]
   },
   {
     category: "DevOps & Infrastructure",
@@ -189,7 +187,7 @@ export const skillsData: SkillCategory[] = [
       "Docker",
       "Dockerfile",
       "Docker Compose",
-      "Kubernetes Fundamentals",
+      "Kubernetes",
       "Minikube"
     ]
   },
@@ -283,6 +281,34 @@ export const experienceData: Experience[] = [
 
 export const projectsData: Project[] = [
   {
+    id: "ecommerce-api",
+    title: "E-Commerce RESTful API",
+    tagline: "Layered role-based e-commerce backend with Sanctum authentication",
+    role: "Backend Developer",
+    ownership: "Backend Developer",
+    problem: "Modern e-commerce applications require strict separation of concerns, robust authorization (Admin/Seller/Customer), and automated transactional workflows.",
+    solution: "Built a Laravel RESTful API with role-based access control for Admin, Seller, and Customer roles. Implemented product and category management, shopping cart, and order management using a layered Controllers → Form Requests → Services → Models architecture with Sanctum authentication and event-driven email notifications.",
+    technologies: [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Laravel Sanctum",
+      "Form Requests",
+      "Service Layer",
+      "Events & Listeners",
+      "Git"
+    ],
+    category: "featured",
+    badge: "Layered Backend API",
+    githubUrl: "https://github.com/mohamedragabdev/ecommerce-api",
+    keyFeatures: [
+      "Role-based access control (Admin, Seller, Customer) via Laravel Sanctum",
+      "Layered architecture: Controllers → Form Requests → Services → Models architecture",
+      "Event/listener-based email notifications, form request validation, model factories, and database seeders",
+      "Product, category, shopping cart, and order management endpoints with structured error handling"
+    ]
+  },
+  {
     id: "vexo",
     title: "Vexo — RESTful Messaging API",
     tagline: "RESTful messaging API with phone registration, Sanctum auth, Laravel Policies, and Reverb broadcasting",
@@ -311,34 +337,6 @@ export const projectsData: Project[] = [
       "Conversation and message workflows with Laravel Policies, ownership checks, and participant-based authorization",
       "Sent, received, and seen message state lifecycle with initial private-channel broadcasting via Laravel Reverb",
       "Applied endpoint rate limiting, automated Pest/PHPUnit tests for core auth & conversation workflows, and API/DB documentation"
-    ]
-  },
-  {
-    id: "docker-kubernetes",
-    title: "Docker & Kubernetes Hands-On",
-    tagline: "Hands-on containerization and Kubernetes cluster orchestration for Laravel & MySQL",
-    role: "DevOps & Infrastructure",
-    ownership: "DevOps & Infrastructure Project",
-    problem: "Modern production applications require reproducible containerized development environments and scalable, self-healing cluster orchestration.",
-    solution: "Built a hands-on learning project covering Docker images, containers, Dockerfiles, Docker Compose networking, volumes, and containerized Laravel/MySQL development with Kubernetes Deployments, ReplicaSets, Pods, Services, scaling, self-healing, rolling updates, and rollbacks on Minikube.",
-    technologies: [
-      "Docker",
-      "Dockerfile",
-      "Docker Compose",
-      "Kubernetes",
-      "Minikube",
-      "Linux",
-      "Git",
-      "GitHub"
-    ],
-    category: "featured",
-    badge: "DevOps & Infrastructure",
-    githubUrl: "https://github.com/mohamedragabdev/docker-containers",
-    keyFeatures: [
-      "Containerized Laravel application with separate MySQL service, shared network, bind mount, and persistent database volume",
-      "Practiced Kubernetes Deployments, ReplicaSets, Pods, Services, labels/selectors, scaling, self-healing, and NodePort networking (with Minikube port mapping)",
-      "Practiced Kubernetes rolling updates, diagnosed image-pull failures, inspected rollout history and revisions, and performed deployment rollbacks",
-      "Documented practical workflows, Kubernetes manifests, and commands in a public GitHub repository"
     ]
   },
   {
@@ -373,31 +371,60 @@ export const projectsData: Project[] = [
     ]
   },
   {
-    id: "ecommerce-api",
-    title: "E-Commerce RESTful API",
-    tagline: "Layered role-based e-commerce backend with Sanctum authentication",
+    id: "adhd-compass",
+    title: "ADHD Compass — Healthcare Platform Backend",
+    tagline: "Backend for a healthcare startup's doctor-appointment platform, built from scratch with Laravel & Sanctum",
     role: "Backend Developer",
-    ownership: "Backend Developer",
-    problem: "Modern e-commerce applications require strict separation of concerns, robust authorization (Admin/Seller/Customer), and automated transactional workflows.",
-    solution: "Built a Laravel RESTful API with role-based access control for Admin, Seller, and Customer roles. Implemented product and category management, shopping cart, and order management using a layered Controllers → Form Requests → Services → Models architecture with Sanctum authentication and event-driven email notifications.",
+    ownership: "Backend Startup from Scratch",
+    problem: "A healthcare startup needs a complete backend — core healthcare workflows, secure authentication, and real-time features — designed from scratch with strict data-ownership rules.",
+    solution: "Building the backend from scratch using Laravel and PHP: REST APIs and backend services supporting core healthcare workflows, relational database schemas with relationships, constraints, indexes, and data ownership rules, Sanctum authentication and authorization with RBAC, Gates, and Policies, and real-time functionality with Laravel Reverb.",
     technologies: [
       "Laravel",
       "PHP",
       "MySQL",
       "Laravel Sanctum",
-      "Form Requests",
-      "Service Layer",
-      "Events & Listeners",
-      "Git"
+      "REST APIs",
+      "Laravel Reverb",
+      "RBAC",
+      "Gates & Policies",
+      "Git",
+      "Linux"
     ],
     category: "featured",
-    badge: "Layered Backend API",
-    githubUrl: "https://github.com/mohamedragabdev/ecommerce-api",
+    badge: "In Development",
     keyFeatures: [
-      "Role-based access control (Admin, Seller, Customer) via Laravel Sanctum",
-      "Layered architecture: Controllers → Form Requests → Services → Models architecture",
-      "Event/listener-based email notifications, form request validation, model factories, and database seeders",
-      "Product, category, shopping cart, and order management endpoints with structured error handling"
+      "REST APIs and backend services supporting core healthcare workflows",
+      "Relational database schemas with relationships, constraints, indexes, and data ownership rules",
+      "Authentication and authorization with Laravel Sanctum, middleware, RBAC, Gates, and Policies",
+      "Validation, error handling, security controls, and rate limiting across API endpoints; real-time features with Laravel Reverb"
+    ]
+  },
+  {
+    id: "docker-kubernetes",
+    title: "Docker & Kubernetes Hands-On",
+    tagline: "Hands-on containerization and Kubernetes cluster orchestration for Laravel & MySQL",
+    role: "DevOps & Infrastructure",
+    ownership: "DevOps & Infrastructure Project",
+    problem: "Modern production applications require reproducible containerized development environments and scalable, self-healing cluster orchestration.",
+    solution: "Built a hands-on learning project covering Docker images, containers, Dockerfiles, Docker Compose networking, volumes, and containerized Laravel/MySQL development with Kubernetes Deployments, ReplicaSets, Pods, Services, scaling, self-healing, rolling updates, and rollbacks on Minikube.",
+    technologies: [
+      "Docker",
+      "Dockerfile",
+      "Docker Compose",
+      "Kubernetes",
+      "Minikube",
+      "Linux",
+      "Git",
+      "GitHub"
+    ],
+    category: "secondary",
+    badge: "DevOps & Infrastructure",
+    githubUrl: "https://github.com/mohamedragabdev/docker-containers",
+    keyFeatures: [
+      "Containerized Laravel application with separate MySQL service, shared network, bind mount, and persistent database volume",
+      "Practiced Kubernetes Deployments, ReplicaSets, Pods, Services, labels/selectors, scaling, self-healing, and NodePort networking (with Minikube port mapping)",
+      "Practiced Kubernetes rolling updates, diagnosed image-pull failures, inspected rollout history and revisions, and performed deployment rollbacks",
+      "Documented practical workflows, Kubernetes manifests, and commands in a public GitHub repository"
     ]
   }
 ];
@@ -422,7 +449,7 @@ export const glucoRagDetails = {
     },
     {
       title: "Ownership & Rate Limiting",
-      desc: "EnsureConversationOwnership middleware enforcing per-user 403 Forbidden isolation; rate limiting capped at 20 requests/minute per user."
+      desc: "EnsureConversationOwnership middleware enforcing per-user 403 Forbidden isolation; Laravel throttle middleware rate limiting on API and message routes."
     },
     {
       title: "ProcessRagMessageJob (Queue)",
@@ -577,7 +604,7 @@ export const architectureNodes: ArchitectureNode[] = [
     label: "React + TS Client",
     subtitle: "Clinician Interface",
     role: "User interface for screening inquiries, citation inspector, and session management.",
-    tech: ["React 18", "TypeScript", "Tailwind CSS"],
+    tech: ["React 19", "TypeScript", "Tailwind CSS v4"],
     details: "Provides a responsive clinician query interface with real-time citation popovers, conversation histories, and clear refusal banners.",
     order: 1
   },
@@ -586,8 +613,8 @@ export const architectureNodes: ArchitectureNode[] = [
     label: "Laravel REST API",
     subtitle: "Auth, Persistence & Queue Dispatch",
     role: "Core orchestrator handling token auth, conversation ownership, and asynchronous queue jobs.",
-    tech: ["Laravel 11", "PHP 8.2+", "Sanctum", "MySQL"],
-    details: "Authenticates users via Sanctum, enforces EnsureConversationOwnership middleware (403 Forbidden), applies 20 req/min rate limits, persists messages/citations to MySQL with cascading deletes, and dispatches ProcessRagMessageJob.",
+    tech: ["Laravel 13", "PHP 8.3", "Sanctum", "MySQL"],
+    details: "Authenticates users via Sanctum, enforces EnsureConversationOwnership middleware (403 Forbidden), applies Laravel throttle middleware rate limits, persists messages/citations to MySQL with cascading deletes, and dispatches ProcessRagMessageJob.",
     order: 2
   },
   {
@@ -636,6 +663,13 @@ export const leadershipData: LeadershipItem[] = [
     organization: "Hult Prize Al-Azhar University Team",
     period: "October 2025 – February 2026",
     description: "Led recruitment, team development, and organizational activities.",
+    type: "leadership"
+  },
+  {
+    title: "Vice President",
+    organization: "Hult Prize Al-Azhar University Team",
+    period: "April 2025 – October 2025",
+    description: "Served as Vice President of the Hult Prize team at Al-Azhar University.",
     type: "leadership"
   },
   {

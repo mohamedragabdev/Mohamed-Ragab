@@ -26,14 +26,15 @@ export const Projects: React.FC = () => {
         <div className="space-y-8">
           {featuredProjects.map((project) => {
             const isVexo = project.id === 'vexo';
-            const isDocker = project.id === 'docker-kubernetes';
+            const isAdhd = project.id === 'adhd-compass';
             const isGlucoRag = project.id === 'glucorag';
+            const isInDevelopment = project.badge === 'In Development';
 
             return (
               <article
                 key={project.id}
                 className={`p-6 sm:p-8 rounded-2xl border transition-all duration-200 hover:-translate-y-1 ${
-                  isVexo
+                  isInDevelopment
                     ? 'bg-gradient-to-b from-white to-amber-50/20 dark:from-bg-dark-card dark:to-bg-dark-elevated/80 border-amber-500/30 dark:border-amber-500/30 shadow-md ring-1 ring-amber-500/10'
                     : isGlucoRag
                     ? 'bg-gradient-to-b from-white to-slate-50/80 dark:from-bg-dark-card dark:to-bg-dark-elevated/80 border-brand-500/40 dark:border-brand-500/40 shadow-md ring-1 ring-brand-500/15'
@@ -47,14 +48,14 @@ export const Projects: React.FC = () => {
                       <span className="font-mono text-xs text-brand-600 dark:text-brand-400 font-semibold uppercase">
                         {isVexo
                           ? 'RESTful Messaging API'
-                          : isDocker
-                          ? 'DevOps & Containerization'
+                          : isAdhd
+                          ? 'Healthcare Startup'
                           : isGlucoRag
                           ? 'Flagship Case Study'
                           : 'Backend REST API'}
                       </span>
                       
-                      {isVexo ? (
+                      {isInDevelopment ? (
                         <>
                           <span className="text-slate-300 dark:text-slate-700">|</span>
                           <span className="inline-flex items-center gap-1.5 text-[11px] font-mono font-medium px-2.5 py-0.5 rounded-full bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border border-amber-300 dark:border-amber-800 shadow-sm">
@@ -181,7 +182,7 @@ export const Projects: React.FC = () => {
           })}
         </div>
 
-        {/* Secondary Project (Taskaty) */}
+        {/* Secondary Projects */}
         {secondaryProjects.length > 0 && (
           <div className="mt-8">
             <h3 className="text-xs font-mono font-semibold uppercase text-slate-500 dark:text-slate-400 tracking-wider mb-4">

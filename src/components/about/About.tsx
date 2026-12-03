@@ -78,7 +78,7 @@ export const About: React.FC = () => {
               </li>
               <li className="flex items-start gap-2">
                 <Check className="w-4 h-4 text-brand-500 shrink-0 mt-0.5" />
-                <span>Docker Containerization &amp; Kubernetes Fundamentals</span>
+                <span>Docker Containerization &amp; Kubernetes</span>
               </li>
             </ul>
           </div>
