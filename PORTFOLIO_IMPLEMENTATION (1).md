@@ -10,7 +10,7 @@
 
 ## 1. Project Overview
 
-Build a professional portfolio website for **Mohamed Ragab**, a Backend/Laravel Developer based in Fayoum, Egypt, currently studying Electrical Engineering (Electronics & Communications) at Al-Azhar University (Oct 2023 – July 2028).
+Build a professional portfolio website for **Mohamed Ragab**, a Backend/Laravel Developer based in Cairo, Egypt, currently studying Electrical Engineering (Electronics & Communications) at Al-Azhar University (Oct 2023 – July 2028).
 
 The portfolio's job is to make Mohamed look like a **serious backend/full-stack software engineer**, not a generic web developer or an "AI tool user." His strongest, most verifiable asset is that he **designed and built a real Laravel backend + database + vector-storage infrastructure** for a multi-service medical RAG system (GlucoRAG), on top of solid, independently-built full-stack work (Shifago) and a healthcare-sector role (ADHD Compass).
 
@@ -39,7 +39,7 @@ Do not use generic titles ("Full Stack Ninja," "Code Wizard," etc.). Do not lead
 Verified facts to use, sourced from CV (`Mohamed_Ragab_CV.docx`), LinkedIn export (`Profile.pdf`), and GlucoRAG project docs (`IMPLEMENTATION.md`, `API_CONTRACT.md`, `PRESENTATION_GUIDE.md`, `RUNBOOK.md`, `RAG_SOURCES.md`, `EVALUATION.md`, `eval_dataset.json`, `POSTMAN_COLLECTION.json`, `POSTMAN_RUNBOOK.md`).
 
 **Contact:**
-- Location: Fayoum, Egypt
+- Location: Cairo, Egypt
 - Phone: +20 110 296 0969
 - Email: mohammed.ragab.business@gmail.com
 - LinkedIn: linkedin.com/in/mohamed-r-ragab

@@ -157,14 +157,14 @@ export const Hero: React.FC = () => {
                 <div className="w-full h-full rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-800/80 relative flex items-center justify-center">
                   {photoExists ? (
                     <img
-                      src="/profile-photo.jpeg"
+                      src="/profile-photo.png"
                       alt="Mohamed Ragab — Backend & Laravel Developer"
                       className="w-full h-full object-cover object-center"
                       onError={(e) => {
                         const target = e.currentTarget;
-                        if (target.src.endsWith('/profile-photo.jpeg')) {
-                          target.src = '/assets/profile-photo.jpeg';
-                        } else if (target.src.endsWith('/assets/profile-photo.jpeg')) {
+                        if (target.src.endsWith('/profile-photo.png')) {
+                          target.src = '/assets/profile-photo.png';
+                        } else if (target.src.endsWith('/assets/profile-photo.png')) {
                           target.src = '/assets/profile-photo.jpg';
                         } else {
                           setPhotoExists(false);

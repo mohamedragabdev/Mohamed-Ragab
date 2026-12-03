@@ -78,7 +78,7 @@ export const personalInfo = {
 
   subheadline: "PHP • Laravel • REST APIs • MySQL",
 
-  location: "Fayoum, Egypt",
+  location: "Cairo, Egypt",
 
   email: "mohammed.ragab.business@gmail.com",
 
