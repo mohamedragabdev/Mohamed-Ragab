@@ -57,12 +57,12 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, setDarkMode }) => {
           : 'bg-transparent py-5'
       }`}
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Logo / Monogram */}
           <a
             href="#"
-            className="flex items-center gap-3 group focus-visible:ring-2 focus-visible:ring-brand-500 rounded-lg p-1"
+            className="flex shrink-0 items-center gap-3 group focus-visible:ring-2 focus-visible:ring-brand-500 rounded-lg p-1"
             aria-label="Mohamed Ragab Home"
           >
             {logoExists ? (
@@ -88,24 +88,24 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, setDarkMode }) => {
             )}
 
             <div className="flex flex-col">
-              <span className="text-sm font-semibold text-slate-900 dark:text-slate-100 tracking-tight leading-none group-hover:text-brand-500 transition-colors">
+              <span className="whitespace-nowrap text-sm font-semibold text-slate-900 dark:text-slate-100 tracking-tight leading-none group-hover:text-brand-500 transition-colors">
                 Mohamed Ragab
               </span>
-              <span className="text-[11px] font-mono text-slate-500 dark:text-slate-400 leading-tight mt-0.5">
+              <span className="whitespace-nowrap text-[11px] font-mono text-slate-500 dark:text-slate-400 leading-tight mt-0.5">
                 Backend / Laravel
               </span>
             </div>
           </a>
 
-          {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
+          {/* Desktop Navigation — xl and up only: 10 links no longer fit at lg widths */}
+          <nav className="hidden shrink-0 xl:flex items-center gap-1 xl:gap-2">
             {navLinks.map((link) => {
               const isActive = activeSection === link.href.substring(1);
               return (
                 <a
                   key={link.name}
                   href={link.href}
-                  className={`px-3 py-1.5 rounded-md text-xs xl:text-sm font-medium transition-all duration-150 relative ${
+                  className={`whitespace-nowrap px-2 py-1.5 rounded-md text-xs xl:text-sm font-medium transition-all duration-150 relative ${
                     isActive
                       ? 'text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/40 font-semibold'
                       : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/50'
@@ -121,7 +121,7 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, setDarkMode }) => {
           </nav>
 
           {/* Right Action Icons & Theme Toggle */}
-          <div className="flex items-center gap-2.5">
+          <div className="flex shrink-0 items-center gap-2.5">
             {/* Resume / Download CV CTA */}
             <a
               href="/assets/resume/Mohamed_Ragab_CV.pdf"
@@ -147,7 +147,7 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, setDarkMode }) => {
             {/* Mobile menu button */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden p-2 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors focus-visible:ring-2 focus-visible:ring-brand-500"
+              className="xl:hidden p-2 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors focus-visible:ring-2 focus-visible:ring-brand-500"
               aria-expanded={mobileMenuOpen}
               aria-label="Toggle main menu"
             >
@@ -158,7 +158,7 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, setDarkMode }) => {
 
         {/* Mobile menu dropdown */}
         {mobileMenuOpen && (
-          <div className="lg:hidden mt-3 pt-3 pb-4 px-2 bg-white dark:bg-bg-dark-elevated rounded-xl border border-slate-200 dark:border-slate-800 shadow-xl space-y-1 animate-in fade-in slide-in-from-top-2 duration-200">
+          <div className="xl:hidden mt-3 pt-3 pb-4 px-2 bg-white dark:bg-bg-dark-elevated rounded-xl border border-slate-200 dark:border-slate-800 shadow-xl space-y-1 animate-in fade-in slide-in-from-top-2 duration-200">
             {navLinks.map((link) => (
               <a
                 key={link.name}
